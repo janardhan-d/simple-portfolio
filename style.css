@@ -1,0 +1,132 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Updated Color Scheme */
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #ffffff; /* Clean White */
+  color: #333333; /* Neutral Dark Gray */
+}
+
+/* Navigation */
+header {
+  background: #0f3460; /* Deep Blue */
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 10px;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  color: #ffffff; /* White for Contrast */
+}
+nav ul li a:hover {
+  color: #ffcc00; /* Gold Accent */
+}
+
+/* Sections */
+section {
+  border: 1px solid #cccccc; /* Light Gray Border */
+  border-radius: 10px; /* Rounded Corners */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle Shadow */
+  padding: 40px;
+  margin-bottom: 20px;
+}
+h1, h2 {
+  margin-bottom: 20px;
+  color: #004080; /* Navy Blue */
+}
+p {
+  margin-bottom: 15px;
+  color: #333333; /* Neutral Dark Gray */
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #00bcd4;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn:hover {
+  background: #0097a7;
+}
+
+/* Professional Aesthetic Borders and Buttons */
+
+/* Buttons */
+button {
+  background-color: #004080; /* Navy Blue */
+  color: #ffffff; /* White Text */
+  border: 2px solid #004080; /* Navy Border */
+  border-radius: 5px; /* Rounded Corners */
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background-color: #ffcc00; /* Gold on Hover */
+  color: #004080; /* Navy Text */
+  border-color: #ffcc00; /* Gold Border */
+}
+
+/* Borders for Sections */
+section {
+  border: 1px solid #cccccc; /* Light Gray Border */
+  border-radius: 10px; /* Rounded Corners */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle Shadow */
+  padding: 40px;
+  margin-bottom: 20px;
+}
+
+/* Borders for Images */
+img {
+  border: 3px solid #004080; /* Navy Border */
+  border-radius: 10px; /* Rounded Corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle Shadow */
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+}
+
+/* Layout with Simple Grids and Alignments */
+
+/* General Grid Container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto; /* Center Align */
+}
